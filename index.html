@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UzType - Minimalist Typing Test</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <div class="logo">uz<span>type</span></div>
+      <div class="modes">
+        <button class="mode-btn active" data-time="15">15s</button>
+        <button class="mode-btn" data-time="30">30s</button>
+        <button class="mode-btn" data-time="60">60s</button>
+      </div>
+    </header>
+
+    <div class="stats-bar">
+      <div id="timer">15</div>
+    </div>
+
+    <div class="result-box" id="result-box">
+      <h2>Natija</h2>
+      <div class="result-grid">
+        <div class="result-item">
+          <h3>WPM (Tezlik)</h3>
+          <p id="wpm-result">0</p>
+        </div>
+        <div class="result-item">
+          <h3>Aniqlik</h3>
+          <p id="acc-result">0%</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="typing-area" id="typing-area">
+      <input type="text" id="hidden-input" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
+      <div id="words-container"></div>
+    </div>
+
+    <button class="restart-btn" id="restart-btn">↻ Qayta boshlash</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
